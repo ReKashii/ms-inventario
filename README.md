@@ -1,4 +1,4 @@
-# Microservicio ms-inventario - BookPoint Chile 📦🏬
+# Microservicio ms-inventario - BookPoint Chile
 > **Área:** Control de Stock, Sucursales y Logística Interna  
 > **Arquitectura:** Microservicios con Spring Boot (Java 17) bajo Patrón CSR  
 > **Puerto por Defecto:** `8082`
@@ -149,7 +149,7 @@ El microservicio incorpora `DataInitializer.java`. Al iniciar la aplicación, si
 *   Siete registros de stock iniciales de prueba (incluyendo libros con stock bajo el mínimo para probar las alertas, y el ID `999` agotado para validar simulaciones de fallos en ventas).
 
 ### Ejecutar el Microservicio:
-Abre una terminal en la raíz del microservicio `ms-inventario` (`C:\Users\renat\OneDrive\Documentos\Duoc\Fullstack I\Bookpoint\ms-inventario`) y ejecuta el comando de arranque:
+Abre una terminal en la raíz del microservicio `ms-inventario`  y ejecuta el comando de arranque:
 
 ```bash
 mvn clean spring-boot:run
